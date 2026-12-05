@@ -1,0 +1,30 @@
+ body {
+     margin: 0;
+     height: 100vh;
+     background-color: #b46868;
+     color: rgb(223, 201, 211);
+     font-family: "Parisienne", cursive;
+
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+ }
+
+
+ h1 {
+     font-size: clamp(48px, 12vw, 80px);
+     text-align: center;
+     margin: 0 0 10px;
+     opacity: 0;
+     transition: opacity 1s;
+ }
+
+
+
+ canvas {
+     cursor: pointer;
+     filter: drop-shadow(0 0 8px #ffc2d4);
+     width: min(400px, 90vw);
+     height: auto;
+ }
